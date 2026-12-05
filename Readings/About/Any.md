@@ -1,6 +1,18 @@
 
 # 2026
 
+GitHub Copilot in Practice - Matthew Scoucoup 
+https://app.pluralsight.com/ilx/video-courses/a27d9048-75b5-498a-8994-e7e9bec58f31/272d92d0-f95d-42b1-bcb6-ca2f18518dd3/05e40589-4d0c-4200-8d72-8ed8b796836b
+Advanced GitHub Copilot - Filip Ekberg
+https://app.pluralsight.com/ilx/video-courses/806a50c6-31f0-4b1a-999c-4f44ae36bf90/d0facee7-e4c3-4e91-92dd-86bc9baed241/2700dd4e-107a-4063-9447-cbe5b141664f
+
+
+Cursor
+- [Applied Cursor AI](https://app.pluralsight.com/library/courses/cursor-ai-applied)        
+- [Getting Started with Cursor AI](https://app.pluralsight.com/library/courses/getting-started-ai-cursor)       
+- [Advanced Features of Cursor AI](https://app.pluralsight.com/library/courses/cursor-ai-advanced-features)
+
+
 * AI-assisted development
 	* agents
 	* orchestration
@@ -917,3 +929,173 @@ Cleveland TX has many long two number streets with trailing words after Rd
 
 * 4757 S Coopers Hawk Bay, Millcreek, UT 84117
 * 4758 S Coopers Hawk Bay, Salt Lake City, UT 84117
+
+# evaluating
+
+
+The approach below works whether you're their manager, a peer, or a stakeholder; only the weight of each section changes.
+
+## 1. Gather evidence first
+
+Don't write from memory, because you'll over-weight the last two months. Collect:
+
+- Delivery data: milestones hit or missed, release dates vs. plan, scope changes, incidents, budget
+- Input from the team (a few short questions to 3-5 people works), product owners, and stakeholders
+- Their own notes, status reports, retros, and any goals set at the start of the year
+
+With 2-3 products, check each one separately. A PM can be excellent on one and struggling on another, and a blended impression hides that.
+
+## 2. Evaluate on the dimensions that matter for a PM
+
+- **Delivery and predictability:** Do plans hold? Are risks raised early or only when they become problems?
+- **Prioritization and scope control:** Can they say no, and manage trade-offs across products competing for the same people?
+- **Team health:** With 10-15 people, look at workload balance, morale, turnover, conflict handling, and whether people are growing.
+- **Communication:** Clarity and honesty with stakeholders, bad news delivered early, useful status reporting rather than just frequent reporting.
+- **Collaboration with tech leads and product owners:** Do they enable the team or become a bottleneck?
+- **Process and improvement:** Do retros lead to real changes? Are they reducing recurring problems?
+- **Ownership and judgment:** How do they act when things are ambiguous or go wrong?
+
+## 3. Structure the feedback
+
+1. **Short summary** (3-4 sentences): overall impression and the one or two things that defined the year.
+2. **Strengths**: 3-4 points, each backed by a concrete example.
+3. **Growth areas**: 2-3 points, each with a specific example and why it matters.
+4. **Impact by product** (optional but useful): a line or two on how they handled each one.
+5. **Next year**: 2-3 goals or focus areas, ideally measurable.
+
+## 4. Make every point specific
+
+Replace vague labels with observable behavior and its effect:
+
+- Vague: "Good communicator."
+    
+- Better: "During the Q2 release delay on Product A, you told stakeholders within a day with a revised plan and options, which kept trust intact and avoided escalation."
+    
+- Vague: "Needs to be more proactive."
+    
+- Better: "The dependency on the payments team in Product B was visible in March but only raised in May, when it had already cost us two weeks. Earlier escalation would have given us options."
+    
+
+A simple pattern: situation, what they did, the impact, and (for growth areas) what you'd like to see instead.
+
+## 5. Common pitfalls
+
+- **Recency bias:** review the whole year, not just recent events.
+- **Judging effort instead of outcomes**, or the reverse. Look at both, and at circumstances outside their control.
+- **Praise sandwiches that bury the message:** be clear about the growth areas rather than softening them into nothing.
+- **Surprises:** nothing in a yearly review should be news. If it is, that's a gap in ongoing feedback worth acknowledging.
+- **Only judging the people-management side or only the delivery side:** a PM needs both.
+- **Ignoring context:** two products with shared resources, reorgs, or shifting priorities all affect results.
+
+## 6. Quick template
+
+> **Summary:** This year you led [X, Y] through [key outcome]. Overall, [one-line assessment].
+> 
+> **What went well:**
+> 
+> - [Strength] — example and impact
+> - [Strength] — example and impact
+> 
+> **Where to grow:**
+> 
+> - [Area] — example, impact, what to try differently
+> 
+> **Focus for next year:**
+> 
+> - [Goal 1], [Goal 2]
+
+If you tell me your role relative to them (their manager, a peer, or a team member) and the tone you want (formal HR form vs. a conversation), I can draft a version with example phrasing for you to adapt.
+
+////
+Thanks, that changes the approach. As a team member giving upward feedback, you can't see budgets or stakeholder conversations, so write from what you directly observe. Your Scrum context and your three values give you a clear lens for that.
+
+## Frame it around your three values
+
+**Trust**
+
+- Does the PM follow through on what they say?
+- Are they transparent about priorities, changes, and bad news from above?
+- Does the team feel safe raising problems or disagreeing?
+
+**Empowering the team**
+
+- Does the team own the "how" (estimates, sprint planning, technical decisions), or does the PM step in?
+- Do they shield the team from mid-sprint scope changes and pressure from outside?
+- With 2-3 products, do they delegate and give people room, or become a bottleneck?
+
+**Learning culture**
+
+- Do retros lead to real changes, or are they a ritual?
+- Is it safe to fail and talk about mistakes without blame?
+- Do people get time and support to grow (training, new areas, mentoring)?
+
+## Scrum-specific things worth commenting on
+
+- How well they protect the sprint, and how they handle work shared across products
+- Quality of backlog refinement and collaboration with the product owners
+- Whether the team's workload and focus are sustainable across products
+- Whether they enable self-organization rather than directing the work
+
+## How to write it
+
+1. Pick 2-3 strengths and 2-3 growth areas. Fewer, well-supported points land better than a long list.
+2. Give a specific example for each: what happened, what the PM did, and the effect on the team.
+3. Phrase growth areas as what would help you and the team, not as a verdict on them. "It would help me if..." works better than "You don't...".
+4. Include one or two suggestions for next year.
+5. Say only what you'd be comfortable saying to them in person.
+
+## Draft you can adapt
+
+> **Overall:** This year, working with you across [Product A and B], I valued [one or two things, e.g. how much space the team had to make its own decisions]. Below are the things that helped most and a few ideas for next year.
+> 
+> **What worked well**
+> 
+> - **Trust:** [Example: when the release in Q2 slipped, you told us early and explained the reasoning from stakeholders, so we could adjust without surprises.]
+> - **Empowering the team:** [Example: you let us own the technical approach for X and backed our estimates when pressure came from outside. It made me feel responsible for the outcome.]
+> - **Learning culture:** [Example: after the incident in Y, the retro stayed blameless and led to a concrete change (Z), which made it feel safe to speak up.]
+> 
+> **What would help even more**
+> 
+> - [Area, e.g. protecting the sprint]: [Example: in sprint N, new work arrived mid-sprint for Product B. It would help if we could discuss trade-offs together before it's added, so we can keep our commitments.]
+> - [Area, e.g. learning time]: [Example: retro actions sometimes lose priority when delivery pressure rises. Reserving a small share of capacity for them would help the team keep improving.]
+> 
+> **Ideas for next year**
+> 
+> - [e.g. Review retro actions at the start of each sprint]
+> - [e.g. Agree on how mid-sprint requests are handled]
+> 
+> Thank you for [something sincere and specific].
+
+If you share a few real situations from this year (good and difficult ones), I can turn them into specific, balanced points and adjust the tone to match your team's culture.
+
+///
+This is worth raising, but in a feedback document about your manager, the way you frame it matters a lot.
+
+## Frame it as a team-level pattern and the manager's role, not a complaint about a person
+
+Naming the teammate turns the feedback into a verdict on him, and the manager may get defensive or focus on the personality. Describe the pattern and its impact instead. That also fits your values, because the real question is how the manager keeps a shared sprint goal and individual initiative in balance.
+
+- **Trust:** Others commit to the sprint goal and rely on each other. When one person consistently works elsewhere, it quietly erodes that trust.
+- **Empowering the team:** Empowerment works within shared goals. Part of the PM's job is making sure autonomy doesn't pull away from the commitment the team made together.
+- **Learning culture:** Independent ideas can be valuable, so the issue isn't initiative. It's that good ideas need a path (backlog, refinement, a spike, innovation time) rather than competing silently with the sprint goal.
+
+## Check yourself before you write it
+
+- How often has this happened, and in which sprints? Concrete examples make it credible.
+- What was the concrete impact: goal missed, work carried over, others covering gaps, dependencies blocked?
+- Has the manager actually seen it, or is it only visible in the daily work? "May not realize" is a fair assumption, but say it as something you've noticed rather than a certainty about what they know.
+- Are his ideas sometimes valuable? Acknowledging that makes your point more balanced.
+
+## Suggested wording
+
+> **What would help even more:** Over the last [few] sprints I've noticed that [some of our work on the sprint goal] was affected because one person's focus was often on other ideas rather than the committed sprint items. The rest of the team works toward the goal together, so when this happens, others pick up the slack or the goal slips. [Example: in sprint N, X wasn't delivered for this reason.]
+> 
+> I don't think the ideas themselves are the problem; some are interesting. What would help is a clearer way to handle them, for example making the sprint goal a stronger shared commitment, checking progress against it in the daily, and giving good ideas a visible path (backlog items, refinement, or a small share of capacity). I think this would protect the team's trust in each other and still keep room for initiative and learning.
+
+## Before or alongside the written feedback
+
+- **Raise it earlier if you can.** A yearly review is a poor place for a manager to first learn about something ongoing. A short heads-up like "I'd like to talk about how we protect sprint goals" gives them a chance to respond.
+- **Use the retro.** A team-level topic like "how do we handle ideas that compete with the sprint goal?" gets the pattern discussed without singling anyone out.
+- **If you haven't talked to your teammate**, a direct, friendly conversation can sometimes resolve it, though that depends on your relationship with him.
+
+If you give me one or two concrete examples (without needing his name), I can fold them into this section so it reads as specific and fair.
